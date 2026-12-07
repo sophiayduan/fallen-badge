@@ -770,8 +770,8 @@
 			(on_board yes)
 			(in_pos_files yes)
 			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "J"
-				(at 0 22.225 0)
+			(property "Reference" "J1"
+				(at 0 22.86 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(effects
@@ -780,8 +780,8 @@
 					)
 				)
 			)
-			(property "Value" "USB_C_Receptacle_USB2.0_14P"
-				(at 0 19.685 0)
+			(property "Value" "USB_C_Receptacle_USB2.0"
+				(at 0 20.32 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(effects
@@ -790,7 +790,7 @@
 					)
 				)
 			)
-			(property "Footprint" ""
+			(property "Footprint" "Connector_USB:USB_C_Receptacle_HCTL_HC-TYPE-C-16P-01A"
 				(at 3.81 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -813,6 +813,50 @@
 				)
 			)
 			(property "Description" "USB 2.0-only 14P Type-C Receptacle connector"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "KLC_S3.3" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "KLC_S4.1" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "KLC_S4.2_VREG_LX" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "LCSC Part #" "C2894897"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -8056,7 +8100,7 @@
 	)
 	(wire
 		(pts
-			(xy 91.44 78.74) (xy 91.44 85.09)
+			(xy 91.44 83.82) (xy 91.44 85.09)
 		)
 		(stroke
 			(width 0)
@@ -8096,7 +8140,7 @@
 	)
 	(wire
 		(pts
-			(xy 41.91 165.1) (xy 45.72 165.1)
+			(xy 41.91 165.1) (xy 53.34 165.1)
 		)
 		(stroke
 			(width 0)
@@ -8413,6 +8457,16 @@
 			(type default)
 		)
 		(uuid "1c616f97-ffda-4a9d-86ec-670b7d743f38")
+	)
+	(wire
+		(pts
+			(xy 190.5 96.52) (xy 190.5 97.79)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1d190edd-8518-428d-9b81-0ee913e5d6a9")
 	)
 	(wire
 		(pts
@@ -8846,7 +8900,7 @@
 	)
 	(wire
 		(pts
-			(xy 53.34 175.26) (xy 41.91 175.26)
+			(xy 53.34 175.26) (xy 50.8 175.26)
 		)
 		(stroke
 			(width 0)
@@ -9626,16 +9680,6 @@
 	)
 	(wire
 		(pts
-			(xy 50.8 165.1) (xy 53.34 165.1)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "883aac0b-caae-413f-882d-dcea056c753f")
-	)
-	(wire
-		(pts
 			(xy 252.73 110.49) (xy 261.62 110.49)
 		)
 		(stroke
@@ -10246,6 +10290,16 @@
 	)
 	(wire
 		(pts
+			(xy 45.72 175.26) (xy 41.91 175.26)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b2d372d1-fabc-488c-bd2f-fce7b9f30a83")
+	)
+	(wire
+		(pts
 			(xy 31.75 177.8) (xy 31.75 175.26)
 		)
 		(stroke
@@ -10513,6 +10567,16 @@
 			(type default)
 		)
 		(uuid "cc98f044-efab-421b-ba51-4daa2c1dcf22")
+	)
+	(wire
+		(pts
+			(xy 190.5 105.41) (xy 190.5 106.68)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "cd1c3560-8f30-4ef9-aac8-a7d53250fa41")
 	)
 	(wire
 		(pts
@@ -11754,7 +11818,7 @@
 				)
 			)
 		)
-		(property "LCSC Part #" "C1779"
+		(property "LCSC Part #" "C69335"
 			(at 190.5 34.29 90)
 			(hide yes)
 			(show_name no)
@@ -12882,7 +12946,7 @@
 				)
 			)
 		)
-		(property "Value" "5k"
+		(property "Value" "5.1k"
 			(at 189.23 55.88 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12925,7 +12989,7 @@
 				)
 			)
 		)
-		(property "LCSC Part #" "C166638"
+		(property "LCSC Part #" "C25905"
 			(at 189.23 52.07 90)
 			(hide yes)
 			(show_name no)
@@ -13164,7 +13228,7 @@
 				)
 			)
 		)
-		(property "Value" "470R"
+		(property "Value" "100R"
 			(at 149.86 160.02 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13240,7 +13304,7 @@
 				)
 			)
 		)
-		(property "LCSC Part #" "C25117"
+		(property "LCSC Part #" "C25076"
 			(at 149.86 163.83 90)
 			(hide yes)
 			(show_name no)
@@ -13600,7 +13664,7 @@
 				)
 			)
 		)
-		(property "Value" "470R"
+		(property "Value" "100R"
 			(at 149.86 171.45 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13676,7 +13740,7 @@
 				)
 			)
 		)
-		(property "LCSC Part #" "C25117"
+		(property "LCSC Part #" "C25076"
 			(at 149.86 175.26 90)
 			(hide yes)
 			(show_name no)
@@ -14052,7 +14116,7 @@
 				)
 			)
 		)
-		(property "LCSC Part #" "C100072"
+		(property "LCSC Part #" "C1525"
 			(at 114.3 88.9 0)
 			(hide yes)
 			(show_name no)
@@ -14156,7 +14220,7 @@
 				)
 			)
 		)
-		(property "LCSC Part #" "C1779"
+		(property "LCSC Part #" "C69335"
 			(at 232.41 45.72 0)
 			(hide yes)
 			(show_name no)
@@ -14947,6 +15011,17 @@
 				)
 			)
 		)
+		(property "LCSC Part #" "C173752"
+			(at 255.27 54.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "73aad1d6-7dd4-472f-9dc8-a0deaa2da984")
 		)
@@ -15140,7 +15215,7 @@
 				)
 			)
 		)
-		(property "Value" "470R"
+		(property "Value" "100R"
 			(at 149.86 148.59 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15216,7 +15291,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C25117"
+		(property "LCSC" "C25076"
 			(at 149.86 152.4 90)
 			(hide yes)
 			(show_name no)
@@ -15227,7 +15302,7 @@
 				)
 			)
 		)
-		(property "LCSC Part #" "C25117"
+		(property "LCSC Part #" "C25076"
 			(at 149.86 152.4 90)
 			(hide yes)
 			(show_name no)
@@ -15474,7 +15549,7 @@
 				)
 			)
 		)
-		(property "LCSC Part #" "C100072"
+		(property "LCSC Part #" "C1525"
 			(at 59.69 88.9 0)
 			(hide yes)
 			(show_name no)
@@ -15952,7 +16027,7 @@
 				)
 			)
 		)
-		(property "LCSC Part #" "C5137471"
+		(property "LCSC Part #" "C76614"
 			(at 137.16 53.34 0)
 			(hide yes)
 			(show_name no)
@@ -16118,6 +16193,85 @@
 			(project "PCB"
 				(path "/435a46f8-68eb-4f0b-9cf0-d55b10470988"
 					(reference "D11")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 190.5 106.68 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "534570d3-dd76-4477-9f54-259ff38fb98d")
+		(property "Reference" "#PWR050"
+			(at 190.5 113.03 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 190.5 111.76 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 190.5 106.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 190.5 106.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 190.5 106.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "0e5c369b-d853-40d6-828e-7ad77cd910ab")
+		)
+		(instances
+			(project "PCB"
+				(path "/435a46f8-68eb-4f0b-9cf0-d55b10470988"
+					(reference "#PWR050")
 					(unit 1)
 				)
 			)
@@ -17254,7 +17408,7 @@
 				)
 			)
 		)
-		(property "LCSC Part #" "C5137471"
+		(property "LCSC Part #" "C76614"
 			(at 170.18 53.34 0)
 			(hide yes)
 			(show_name no)
@@ -17360,6 +17514,84 @@
 		)
 	)
 	(symbol
+		(lib_id "power:+3.3V")
+		(at 190.5 96.52 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "7748f205-eabf-488f-a930-aa3d805bbfcc")
+		(property "Reference" "#PWR039"
+			(at 190.5 100.33 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+3.3V"
+			(at 190.5 91.44 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 190.5 96.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 190.5 96.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+3.3V\""
+			(at 190.5 96.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "9d4a5723-886b-4cf5-8714-b391ec3ac681")
+		)
+		(instances
+			(project "PCB"
+				(path "/435a46f8-68eb-4f0b-9cf0-d55b10470988"
+					(reference "#PWR039")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:C")
 		(at 274.32 52.07 90)
 		(unit 1)
@@ -17445,7 +17677,7 @@
 				)
 			)
 		)
-		(property "LCSC Part #" "C100072"
+		(property "LCSC Part #" "C1525"
 			(at 274.32 52.07 90)
 			(hide yes)
 			(show_name no)
@@ -17657,7 +17889,7 @@
 				)
 			)
 		)
-		(property "LCSC Part #" "C2906874"
+		(property "LCSC Part #" "C25905"
 			(at 53.34 31.75 90)
 			(hide yes)
 			(show_name no)
@@ -17960,7 +18192,7 @@
 				)
 			)
 		)
-		(property "LCSC Part #" "C100072"
+		(property "LCSC Part #" "C1525"
 			(at 21.59 88.9 0)
 			(hide yes)
 			(show_name no)
@@ -18095,7 +18327,7 @@
 				)
 			)
 		)
-		(property "LCSC Part #" "C2906874"
+		(property "LCSC Part #" "C25905"
 			(at 53.34 34.29 90)
 			(hide yes)
 			(show_name no)
@@ -18347,7 +18579,7 @@
 				)
 			)
 		)
-		(property "LCSC Part #" "C100072"
+		(property "LCSC Part #" "C1525"
 			(at 120.65 88.9 0)
 			(hide yes)
 			(show_name no)
@@ -19539,7 +19771,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Connector_FFC-FPC:TE_2-1734839-4_1x24-1MP_P0.5mm_Horizontal"
+		(property "Footprint" "fallen-badge:FPC-SMD_24P-P0.50_05B20U24P"
 			(at 271.78 118.11 0)
 			(hide yes)
 			(show_name no)
@@ -20032,7 +20264,7 @@
 				)
 			)
 		)
-		(property "LCSC Part #" "C100072"
+		(property "LCSC Part #" "C1525"
 			(at 34.29 88.9 0)
 			(hide yes)
 			(show_name no)
@@ -20064,6 +20296,99 @@
 			(project "PCB"
 				(path "/435a46f8-68eb-4f0b-9cf0-d55b10470988"
 					(reference "C10")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 190.5 101.6 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "a2216cca-c14c-4349-a1b2-06a79c248d24")
+		(property "Reference" "C41"
+			(at 194.31 100.3299 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "4.7uF"
+			(at 194.31 102.8699 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
+			(at 191.4652 105.41 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "C98192"
+			(at 190.5 101.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor"
+			(at 190.5 101.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Part #" "C98192"
+			(at 190.5 101.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "21fef5fb-24aa-4fee-90b6-a058bd94ca72")
+		)
+		(pin "1"
+			(uuid "e1d6ca2f-fbe9-45ee-aef7-2c9c09cb61e0")
+		)
+		(instances
+			(project "PCB"
+				(path "/435a46f8-68eb-4f0b-9cf0-d55b10470988"
+					(reference "C41")
 					(unit 1)
 				)
 			)
@@ -20301,7 +20626,7 @@
 				)
 			)
 		)
-		(property "LCSC Part #" "C100072"
+		(property "LCSC Part #" "C1525"
 			(at 53.34 88.9 0)
 			(hide yes)
 			(show_name no)
@@ -20475,7 +20800,8 @@
 	)
 	(symbol
 		(lib_id "Device:R_Small")
-		(at 48.26 165.1 90)
+		(at 48.26 175.26 90)
+		(mirror x)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -20485,7 +20811,7 @@
 		(dnp no)
 		(uuid "ab2076e5-0dee-4920-8dc6-0a452bc181a5")
 		(property "Reference" "R1"
-			(at 48.26 160.02 90)
+			(at 48.26 180.34 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -20495,7 +20821,7 @@
 			)
 		)
 		(property "Value" "1k"
-			(at 48.26 162.56 90)
+			(at 48.26 177.8 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -20505,7 +20831,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
-			(at 48.26 165.1 0)
+			(at 48.26 175.26 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20516,7 +20842,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 48.26 165.1 0)
+			(at 48.26 175.26 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20527,7 +20853,7 @@
 			)
 		)
 		(property "Description" "Resistor, small symbol"
-			(at 48.26 165.1 0)
+			(at 48.26 175.26 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20538,7 +20864,7 @@
 			)
 		)
 		(property "KLC_S3.3" ""
-			(at 48.26 165.1 90)
+			(at 48.26 175.26 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20549,7 +20875,7 @@
 			)
 		)
 		(property "KLC_S4.1" ""
-			(at 48.26 165.1 90)
+			(at 48.26 175.26 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20560,7 +20886,7 @@
 			)
 		)
 		(property "KLC_S4.2_VREG_LX" ""
-			(at 48.26 165.1 90)
+			(at 48.26 175.26 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20570,8 +20896,8 @@
 				)
 			)
 		)
-		(property "LCSC Part #" "C852624"
-			(at 48.26 165.1 90)
+		(property "LCSC Part #" "C11702"
+			(at 48.26 175.26 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21148,7 +21474,7 @@
 				)
 			)
 		)
-		(property "LCSC Part #" "C5137471"
+		(property "LCSC Part #" "C76614"
 			(at 157.48 53.34 0)
 			(hide yes)
 			(show_name no)
@@ -21466,7 +21792,7 @@
 				)
 			)
 		)
-		(property "Value" "470R"
+		(property "Value" "100R"
 			(at 149.86 182.88 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21542,7 +21868,7 @@
 				)
 			)
 		)
-		(property "LCSC Part #" "C25117"
+		(property "LCSC Part #" "C25076"
 			(at 149.86 186.69 90)
 			(hide yes)
 			(show_name no)
@@ -22360,7 +22686,7 @@
 				)
 			)
 		)
-		(property "LCSC Part #" "C100072"
+		(property "LCSC Part #" "C1525"
 			(at 40.64 88.9 0)
 			(hide yes)
 			(show_name no)
@@ -22399,7 +22725,7 @@
 	)
 	(symbol
 		(lib_id "power:+1V1")
-		(at 91.44 78.74 0)
+		(at 91.44 83.82 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -22410,7 +22736,7 @@
 		(fields_autoplaced yes)
 		(uuid "cfe33c64-ff34-4920-810b-2987125a3e10")
 		(property "Reference" "#PWR02"
-			(at 91.44 82.55 0)
+			(at 91.44 87.63 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -22421,7 +22747,7 @@
 			)
 		)
 		(property "Value" "+1V1"
-			(at 91.44 73.66 0)
+			(at 91.44 78.74 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -22431,7 +22757,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 91.44 78.74 0)
+			(at 91.44 83.82 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -22442,7 +22768,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 91.44 78.74 0)
+			(at 91.44 83.82 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -22453,7 +22779,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"+1V1\""
-			(at 91.44 78.74 0)
+			(at 91.44 83.82 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -22542,7 +22868,7 @@
 				)
 			)
 		)
-		(property "LCSC Part #" "C1779"
+		(property "LCSC Part #" "C69335"
 			(at 219.71 45.72 0)
 			(hide yes)
 			(show_name no)
@@ -24485,7 +24811,7 @@
 				)
 			)
 		)
-		(property "LCSC Part #" "C100072"
+		(property "LCSC Part #" "C1525"
 			(at 46.99 88.9 0)
 			(hide yes)
 			(show_name no)
@@ -24821,7 +25147,7 @@
 				)
 			)
 		)
-		(property "LCSC Part #" "C100072"
+		(property "LCSC Part #" "C1525"
 			(at 27.94 88.9 0)
 			(hide yes)
 			(show_name no)
@@ -25026,7 +25352,7 @@
 				)
 			)
 		)
-		(property "LCSC Part #" "C100072"
+		(property "LCSC Part #" "C1525"
 			(at 107.95 88.9 0)
 			(hide yes)
 			(show_name no)
@@ -25408,7 +25734,7 @@
 				)
 			)
 		)
-		(property "LCSC Part #" "C453643"
+		(property "LCSC Part #" "C25105"
 			(at 45.72 102.87 90)
 			(hide yes)
 			(show_name no)
@@ -25670,7 +25996,7 @@
 				)
 			)
 		)
-		(property "LCSC Part #" "C5137471"
+		(property "LCSC Part #" "C76614"
 			(at 113.03 50.8 0)
 			(hide yes)
 			(show_name no)
